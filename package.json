@@ -1,0 +1,18 @@
+{
+  "name": "token-counters",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "nllb": "tsx nllb-count.ts",
+    "it2": "tsx indictrans2-count.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@sctg/sentencepiece-js": "^1.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "tsx": "^4.23.13",
+    "typescript": "^5.9.3"
+  }
+}
